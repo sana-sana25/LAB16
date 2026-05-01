@@ -62,6 +62,7 @@ ServiceChronometreJava/
 <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
 <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
 ```
+<img width="591" height="751" alt="1" src="https://github.com/user-attachments/assets/68daac41-78a8-450a-a8df-7c5af89637f5" />
 
 ---
 
